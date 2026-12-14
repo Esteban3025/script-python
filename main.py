@@ -11,9 +11,9 @@ CASTROL     = os.path.join(os.path.expanduser("~"), "Desktop", "CASTROL")
 
 # Planilla de puntos de cada año. Para procesar un año nuevo, agregarlo aca.
 YEARS: dict[int, str] = {
-    # 2023: os.path.join(CASTROL, "2023", "CARGA DE PUNTOS 2023.xlsx"),
-    # 2024: os.path.join(CASTROL, "2024", "CARGA DE PUNTOS 2024.xlsx"),
-    # 2025: os.path.join(CASTROL, "2025", "CARGA DE PUNTOS 2025.xlsm"),
+    2023: os.path.join(CASTROL, "2023", "CARGA DE PUNTOS 2023.xlsx"),
+    2024: os.path.join(CASTROL, "2024", "CARGA DE PUNTOS 2024.xlsx"),
+    2025: os.path.join(CASTROL, "2025", "CARGA DE PUNTOS 2025.xlsm"),
     2026: os.path.join(CASTROL, "2026", "CARGA DE PUNTOS 2026.xlsm"),
 }
 
